@@ -1,8 +1,20 @@
-"""Write the laptop's one-percent battery excuse."""
+"""Write the laptop's one-percent battery excuse.
+
+This line won the gate through meta-irony: the laptop itself kept the tabs
+open while researching how to save battery. Speaking in the laptop's own
+voice makes the excuse personal, and the research-tabs premise gives it a
+fresh angle compared with generic battery jokes.
+"""
 
 from pathlib import Path
 
-ENTRY_TEXT = 'I kept 47 tabs open for you. All of them were "how to save battery." You\'re welcome. I\'m done.'
+ENTRY_PARTS = (
+    "I kept 47 tabs open for you.",
+    'All of them were "how to save battery."',
+    "You're welcome.",
+    "I'm done.",
+)
+ENTRY_TEXT = " ".join(ENTRY_PARTS)
 
 
 def main():
